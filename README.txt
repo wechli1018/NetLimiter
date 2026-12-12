@@ -1,0 +1,1 @@
+A lightweight Windows tool that caps the download and upload speed of specific programs without slowing down anything else.
